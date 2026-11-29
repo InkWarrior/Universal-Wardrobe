@@ -1,0 +1,16 @@
+{
+  "itemName" : "iwuni_biomutantdye",
+  "price" : 25,
+  "rarity" : "Common",
+  "category" : "iwuniUniqueDye",
+  "inventoryIcon" : "iwuni_biomutantdye.png",
+  "description" : "This coloured dye can be applied to a piece of armour or clothing with a right-click.",
+  "shortdescription" : "^#5c9886;Biomutant Dye^reset; Dye",
+
+  "dyeDirectives" : {"ffca8a" : "5c9886", "e0975c" : "497364", "a85636" : "385c46", "6f2919" : "283f36"},
+  "dyeColorIndex": false,
+
+  "radioMessagesOnPickup" : [ "pickupdye" ],
+
+  "scripts" : [ "/scripts/augments/dye.lua" ]
+}

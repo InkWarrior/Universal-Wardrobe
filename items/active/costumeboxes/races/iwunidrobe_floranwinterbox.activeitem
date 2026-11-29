@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_floranwinterbox",
+  "price" : 250,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Common",
+  "category" : "iwuniCostumeSet",
+  "description" : "A set of fur clothes; feels like a season ends, only to begin again.",
+  "shortdescription" : "Winter Mane Clothes",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_floranwinterbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "floranboxicon.png",
+  "animation" : "iwunidrobe_floranbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_floranwinterboxloot",
+    "level" : 1
+  }
+}

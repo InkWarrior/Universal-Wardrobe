@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_floranmanebox",
+  "price" : 250,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Common",
+  "category" : "iwuniCostumeSet",
+  "description" : "Simple clothes made out of fur, they will keep you warm.",
+  "shortdescription" : "Mane Clothes",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_floranmanebox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "floranboxicon.png",
+  "animation" : "iwunidrobe_floranbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_floranmaneboxloot",
+    "level" : 1
+  }
+}

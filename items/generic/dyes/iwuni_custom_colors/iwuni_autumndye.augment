@@ -1,0 +1,16 @@
+{
+  "itemName" : "iwuni_autumndye",
+  "price" : 25,
+  "rarity" : "Common",
+  "category" : "iwuniUniqueDye",
+  "inventoryIcon" : "iwuni_autumndye.png",
+  "description" : "This coloured dye can be applied to a piece of armour or clothing with a right-click.",
+  "shortdescription" : "^#ff6823;Autumn Orange Dye^reset; Dye",
+
+  "dyeDirectives" : {"ffca8a" : "ff9627", "e0975c" : "ff6823", "a85636" : "c01c13", "6f2919" : "850d1b"},
+  "dyeColorIndex": false,
+
+  "radioMessagesOnPickup" : [ "pickupdye" ],
+
+  "scripts" : [ "/scripts/augments/dye.lua" ]
+}

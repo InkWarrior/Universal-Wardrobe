@@ -1,0 +1,10 @@
+{
+  "input" : [
+    { "item" : "plantfibre", "count" : 30 },
+    { "item" : "cottonwool", "count" : 2 },
+    { "item" : "fabric", "count" : 15 }
+  ],
+  "duration" : 1,
+  "output" : { "item" : "iwunidrobe_splasherbox", "count" : 1 },
+  "groups" : [ "iwuni_maincraftingstation", "iwuni_uniqueclothes" ]
+}

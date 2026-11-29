@@ -1,0 +1,16 @@
+{
+  "itemName" : "iwuni_cherrydye",
+  "price" : 25,
+  "rarity" : "Common",
+  "category" : "iwuniUniqueDye",
+  "inventoryIcon" : "iwuni_cherrydye.png",
+  "description" : "This coloured dye can be applied to a piece of armour or clothing with a right-click.",
+  "shortdescription" : "^#ffb4c3;Cherry Leaf Dye^reset; Dye",
+
+  "dyeDirectives" : {"ffca8a" : "fde3ec", "e0975c" : "ffb4c3", "a85636" : "ec7f97", "6f2919" : "bf5069"},
+  "dyeColorIndex": false,
+
+  "radioMessagesOnPickup" : [ "pickupdye" ],
+
+  "scripts" : [ "/scripts/augments/dye.lua" ]
+}

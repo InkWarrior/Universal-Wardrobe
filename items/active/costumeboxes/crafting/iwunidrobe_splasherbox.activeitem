@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_splasherbox",
+  "price" : 2500,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Legendary",
+  "category" : "iwuniCostumeSet",
+  "description" : "A full splasher set, pristine and ready to be worn.",
+  "shortdescription" : "^#dbfc33;Splasher Set^reset;",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_splasherbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "splashericon.png",
+  "animation" : "iwunidrobe_customizationbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_splasherboxloot",
+    "level" : 1
+  }
+}

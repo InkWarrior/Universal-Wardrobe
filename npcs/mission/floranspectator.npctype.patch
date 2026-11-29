@@ -1,11 +1,6 @@
 [
   [
     {
-      "op": "test",
-      "path": "/items/override/0/1/0/head",
-      "inverse": true
-    },
-    {
       "op": "add",
       "path": "/items/override/0/1/0/head",
       "value": [
@@ -54,6 +49,261 @@
             ]
           }
         },
+        {
+          "name": "iwunidrobe_floranhat5",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat6",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat7",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat8",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat9",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat10",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat10a",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat11",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat12",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat13",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat14",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat15",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat16",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat17",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat18",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat19",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "iwunidrobe_floranhat20",
+          "parameters": {
+            "colorIndex": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
         "",
         "",
         "",
@@ -62,10 +312,6 @@
     }
   ],
   [
-    {
-      "op": "test",
-      "path": "/items/override/0/1/0/chest"
-    },
     {
       "op": "add",
       "path": "/items/override/0/1/0/chest/-",
@@ -103,13 +349,66 @@
           ]
         }
       }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest/-",
+      "value": {
+        "name": "iwunidrobe_weepingchest",
+        "parameters": {
+          "colorIndex": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest/-",
+      "value": {
+        "name": "iwunidrobe_mossyvestchest",
+        "parameters": {
+          "colorIndex": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest/-",
+      "value": {
+        "name": "iwunidrobe_leafponchochest",
+        "parameters": {
+          "colorIndex": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
     }
   ],
   [
-    {
-      "op": "test",
-      "path": "/items/override/0/1/0/legs"
-    },
     {
       "op": "add",
       "path": "/items/override/0/1/0/legs/-",
@@ -146,6 +445,695 @@
             9
           ]
         }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_weepingpants",
+        "parameters": {
+          "colorIndex": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    }
+  ],
+  [
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_linenchest"
+          },
+          {
+            "name": "iwunidrobe_springchest"
+          },
+          {
+            "name": "iwunidrobe_summerchest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_floranhat1",
+            "parameters": {
+              "colorIndex": 0
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat3",
+            "parameters": {
+              "colorIndex": 0
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat3a",
+            "parameters": {
+              "colorIndex": 0
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat4",
+            "parameters": {
+              "colorIndex": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat4d",
+            "parameters": {
+              "colorIndex": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat4b",
+            "parameters": {
+              "colorIndex": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat5",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat6",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat7",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat8",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat9",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat10",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat10a",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat11",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat12",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat13",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat14",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat15",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat16",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat17",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat18",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat19",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat20",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          "",
+          "",
+          "",
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_linenpants"
+          },
+          {
+            "name": "iwunidrobe_springpants"
+          },
+          {
+            "name": "iwunidrobe_summerpants"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_linenchest"
+          },
+          {
+            "name": "iwunidrobe_springchest"
+          },
+          {
+            "name": "iwunidrobe_summerchest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_floranhat1",
+            "parameters": {
+              "colorIndex": 0
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat3",
+            "parameters": {
+              "colorIndex": 0
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat3a",
+            "parameters": {
+              "colorIndex": 0
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat4",
+            "parameters": {
+              "colorIndex": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat4d",
+            "parameters": {
+              "colorIndex": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat4b",
+            "parameters": {
+              "colorIndex": [
+                0,
+                11
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat5",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat6",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat7",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat8",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat9",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat10",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat10a",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat11",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat12",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat13",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat14",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat15",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat16",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat17",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat18",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat19",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          {
+            "name": "iwunidrobe_floranhat20",
+            "parameters": {
+              "colorIndex": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          },
+          "",
+          "",
+          "",
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_linenpants"
+          },
+          {
+            "name": "iwunidrobe_springpants"
+          },
+          {
+            "name": "iwunidrobe_summerpants"
+          }
+        ]
       }
     }
   ]

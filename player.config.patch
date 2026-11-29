@@ -334,6 +334,20 @@
             "item": "iwunidrobe_goldenbox"
         }
     },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_splasherbox"
+        }
+    },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_biomutantbox"
+        }
+    },
 
 //UNIVERSAL WARDROBE - DYES
 //CUSTOM
@@ -456,7 +470,27 @@
             "item": "iwuni_icedye"
         }
     },
-
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwuni_autumndye"
+        }
+    },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwuni_cherrydye"
+        }
+    },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwuni_biomutantdye"
+        }
+    },
 
 //OLD PALETTE
     {

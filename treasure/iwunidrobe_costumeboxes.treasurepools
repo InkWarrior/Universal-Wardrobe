@@ -937,6 +937,76 @@
    ]
   ],
 
+  "iwunidrobe_floranlinenboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_linenchest"},
+        {"weight" : 1, "item" : "iwunidrobe_linenpants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_floranspringboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_springchest"},
+        {"weight" : 1, "item" : "iwunidrobe_springpants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_floransummerboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_summerchest"},
+        {"weight" : 1, "item" : "iwunidrobe_summerpants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_floranmaneboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_manechest"},
+        {"weight" : 1, "item" : "iwunidrobe_manepants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_floranautumnboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_autumnchest"},
+        {"weight" : 1, "item" : "iwunidrobe_autumnpants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_floranwinterboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_winterchest"},
+        {"weight" : 1, "item" : "iwunidrobe_winterpants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_floranweepingboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_weepingchest"},
+        {"weight" : 1, "item" : "iwunidrobe_weepingpants"}
+      ]
+    }
+   ]
+  ],
+
   "iwunidrobe_lurkerboxloot" : [
     [0, {
       "fill" : [
@@ -1278,6 +1348,29 @@
         {"weight" : 1, "item" : "iwunidrobe_corpotrooperchest"},
         {"weight" : 1, "item" : "iwunidrobe_corpotrooperpants"},
         {"weight" : 1, "item" : "iwunidrobe_corpotroopercanisterback"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_splasherboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_splasherhead"},
+        {"weight" : 1, "item" : "iwunidrobe_splasherchest"},
+        {"weight" : 1, "item" : "iwunidrobe_splasherpants"}
+      ]
+    }
+   ]
+  ],
+
+  "iwunidrobe_biomutantboxloot" : [
+    [0, {
+      "fill" : [
+        {"weight" : 1, "item" : "iwunidrobe_biomutanthead"},
+        {"weight" : 1, "item" : "iwunidrobe_biomutantchest"},
+        {"weight" : 1, "item" : "iwunidrobe_biomutantpants"},
+        {"weight" : 1, "item" : "iwunidrobe_biopackback"}
       ]
     }
    ]

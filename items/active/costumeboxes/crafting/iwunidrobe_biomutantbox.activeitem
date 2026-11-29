@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_biomutantbox",
+  "price" : 2500,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Legendary",
+  "category" : "iwuniCostumeSet",
+  "description" : "A growing mutant plant; it will attach to you.",
+  "shortdescription" : "^#dbfc33;Biomutant Set^reset;",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_biomutantbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "biomutanticon.png",
+  "animation" : "iwunidrobe_customizationbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_biomutantboxloot",
+    "level" : 1
+  }
+}

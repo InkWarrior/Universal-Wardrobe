@@ -774,6 +774,90 @@
           },
           {
             "item": {
+              "name": "iwunidrobe_weepingchest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_weepingpants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_winterchest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_winterpants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_autumnchest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_autumnpants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_manechest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_manepants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_summerchest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_summerpants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_springchest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_springpants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_linenchest"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_linenpants"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
               "name": "iwunidrobe_leafponchochest"
             },
             "rarity": 0.05
@@ -871,6 +955,48 @@
           {
             "item": {
               "name": "iwunidrobe_floransurvivalistbox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floranweepingbox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floranautumnbox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floranlinenbox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floranmanebox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floranspringbox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floransummerbox"
+            },
+            "rarity": 0.05
+          },
+          {
+            "item": {
+              "name": "iwunidrobe_floranwinterbox"
             },
             "rarity": 0.05
           },
@@ -3359,115 +3485,7 @@
         "item": {
           "name": "iwunidrobe_butcherchest",
           "parameters": {
-            "colorIndex": 1
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 3
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 4
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 5
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 6
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 7
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 8
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 9
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 10
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherchest",
-          "parameters": {
-            "colorIndex": 11
+            "colorIndex": 0
           }
         }
       }
@@ -3479,115 +3497,7 @@
         "item": {
           "name": "iwunidrobe_butcherpants",
           "parameters": {
-            "colorIndex": 1
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 3
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 4
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 5
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 6
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 7
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 8
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 9
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 10
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_butcherpants",
-          "parameters": {
-            "colorIndex": 11
+            "colorIndex": 0
           }
         }
       }
@@ -3599,115 +3509,7 @@
         "item": {
           "name": "iwunidrobe_sawboneschest",
           "parameters": {
-            "colorIndex": 1
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 3
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 4
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 5
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 6
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 7
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 8
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 9
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 10
-          }
-        }
-      }
-    },
-    {
-      "op": "add",
-      "path": "/floranclothes/0/1/-",
-      "value": {
-        "item": {
-          "name": "iwunidrobe_sawboneschest",
-          "parameters": {
-            "colorIndex": 11
+            "colorIndex": 0
           }
         }
       }
@@ -3719,7 +3521,7 @@
         "item": {
           "name": "iwunidrobe_sawbonespants",
           "parameters": {
-            "colorIndex": 1
+            "colorIndex": 0
           }
         }
       }
@@ -3729,9 +3531,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_weepingchest",
           "parameters": {
-            "colorIndex": 3
+            "colorIndex": 0
           }
         }
       }
@@ -3741,9 +3543,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_weepingpants",
           "parameters": {
-            "colorIndex": 4
+            "colorIndex": 0
           }
         }
       }
@@ -3753,9 +3555,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_winterchest",
           "parameters": {
-            "colorIndex": 5
+            "colorIndex": 0
           }
         }
       }
@@ -3765,9 +3567,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_winterpants",
           "parameters": {
-            "colorIndex": 6
+            "colorIndex": 0
           }
         }
       }
@@ -3777,9 +3579,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_autumnchest",
           "parameters": {
-            "colorIndex": 7
+            "colorIndex": 0
           }
         }
       }
@@ -3789,9 +3591,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_autumnpants",
           "parameters": {
-            "colorIndex": 8
+            "colorIndex": 0
           }
         }
       }
@@ -3801,9 +3603,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_manechest",
           "parameters": {
-            "colorIndex": 9
+            "colorIndex": 0
           }
         }
       }
@@ -3813,9 +3615,9 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_manepants",
           "parameters": {
-            "colorIndex": 10
+            "colorIndex": 0
           }
         }
       }
@@ -3825,9 +3627,69 @@
       "path": "/floranclothes/0/1/-",
       "value": {
         "item": {
-          "name": "iwunidrobe_sawbonespants",
+          "name": "iwunidrobe_summerchest",
           "parameters": {
-            "colorIndex": 11
+            "colorIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_summerpants",
+          "parameters": {
+            "colorIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_springchest",
+          "parameters": {
+            "colorIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_springpants",
+          "parameters": {
+            "colorIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_linenchest",
+          "parameters": {
+            "colorIndex": 0
+          }
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_linenpants",
+          "parameters": {
+            "colorIndex": 0
           }
         }
       }
@@ -4123,6 +3985,69 @@
       "value": {
         "item": {
           "name": "iwunidrobe_sawbonesbox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floranwinterbox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floransummerbox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floranspringbox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floranmanebox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floranlinenbox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floranautumnbox"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/floranclothes/0/1/-",
+      "value": {
+        "item": {
+          "name": "iwunidrobe_floranweepingbox"
         }
       }
     },
