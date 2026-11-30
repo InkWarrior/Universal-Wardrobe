@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Common",
   "category" : "iwuniCostumeSet",
-  "description" : "A set of fur clothes; feels like a season ends, only to begin again.",
+  "description" : "A set of fur clothes; feels like a season's end, only to begin again.",
   "shortdescription" : "Winter Mane Clothes",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {
