@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Common",
   "category" : "iwuniCostumeSet",
-  "description" : "A set of fur clothes; looks like deciduous trees, waving goodbyes.",
+  "description" : "A set of fur clothes; looks like a deciduous tree waving goodbye.",
   "shortdescription" : "Autumn Mane Clothes",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {

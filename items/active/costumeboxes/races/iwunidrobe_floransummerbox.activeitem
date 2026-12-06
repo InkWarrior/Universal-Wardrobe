@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Common",
   "category" : "iwuniCostumeSet",
-  "description" : "A set of linen clothes; feels like foliage, dancing in the wind.",
+  "description" : "A set of linen clothes; feels like foliage dancing in the wind.",
   "shortdescription" : "Linen Summer Clothes",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {

@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Common",
   "category" : "iwuniCostumeSet",
-  "description" : "A set of linen clothes; smells like flowers, and sweet petrichor.",
+  "description" : "A set of linen clothes; smells like flowers and sweet petrichor.",
   "shortdescription" : "Linen Spring Clothes",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {
