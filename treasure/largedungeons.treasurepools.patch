@@ -728,6 +728,14 @@
                 "weight": 0.02,
                 "item": "iwunidrobe_glowfruitback"
             }
+        },
+        {
+            "op": "add",
+            "path": "/floranhuntinggroundsChestTreasure/0/1/pool/-",
+            "value": {
+                "weight": 0.02,
+                "item": "iwunidrobe_warmongerbox"
+            }
         }
     ],
 
@@ -983,6 +991,14 @@
                 "weight": 0.02,
                 "item": "iwunidrobe_glowfruitback"
             }
+        },
+        {
+            "op": "add",
+            "path": "/florancanyonChestTreasure/0/1/pool/-",
+            "value": {
+                "weight": 0.02,
+                "item": "iwunidrobe_bloomingbox"
+            }
         }
     ],
 
@@ -1228,6 +1244,14 @@
             "value": {
                 "weight": 0.01,
                 "item": "iwunidrobe_glowfruitback"
+            }
+        },
+        {
+            "op": "add",
+            "path": "/floranvillagetowerChestTreasure/0/1/pool/-",
+            "value": {
+                "weight": 0.02,
+                "item": "iwunidrobe_nuytsianbox"
             }
         }
     ],

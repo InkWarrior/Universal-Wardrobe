@@ -1,0 +1,49 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "predatoryback",
+            "parameters": {
+              "colorIndex": 5
+            }
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_warmongerchest",
+            "parameters": {
+              "colorIndex": 0
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_warmongerhead",
+            "parameters": {
+              "colorIndex": 0
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_warmongerpants",
+            "parameters": {
+              "colorIndex": 0
+            }
+          }
+        ],
+        "primary": [
+          "npcassaultrifle"
+        ]
+      }
+    }
+  ]
+]

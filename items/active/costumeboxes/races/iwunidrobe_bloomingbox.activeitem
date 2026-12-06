@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_bloomingbox",
+  "price" : 1500,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Rare",
+  "category" : "iwuniCostumeSet",
+  "description" : "An old rusty armor, now reclaimed by nature.",
+  "shortdescription" : "Blooming Set",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_bloomingbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "bloomingicon.png",
+  "animation" : "iwunidrobe_floranbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_bloomingboxloot",
+    "level" : 1
+  }
+}

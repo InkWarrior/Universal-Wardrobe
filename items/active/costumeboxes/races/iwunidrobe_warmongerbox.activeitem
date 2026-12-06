@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_warmongerbox",
+  "price" : 1500,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Rare",
+  "category" : "iwuniCostumeSet",
+  "description" : "A Floran attire for war times between tribes.",
+  "shortdescription" : "Warmonger Set",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_warmongerbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "warmongericon.png",
+  "animation" : "iwunidrobe_floranbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_warmongerboxloot",
+    "level" : 1
+  }
+}

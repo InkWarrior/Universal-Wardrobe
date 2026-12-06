@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_sporemancerbox",
+  "price" : 1500,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Rare",
+  "category" : "iwuniCostumeSet",
+  "description" : "These clothes are full of moss and fungi!",
+  "shortdescription" : "Sporemancer Set",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_sporemancerbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "sporemancericon.png",
+  "animation" : "iwunidrobe_floranbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_sporemancerboxloot",
+    "level" : 1
+  }
+}

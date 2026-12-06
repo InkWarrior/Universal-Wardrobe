@@ -25,6 +25,20 @@
             "item": "iwunidrobe_scientistskirt"
         }
     },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_lurkeraltbox"
+        }
+    },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_bloomingaltbox"
+        }
+    },
 
 
     {

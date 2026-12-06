@@ -1,0 +1,28 @@
+{
+  "itemName" : "iwunidrobe_nuytsianbox",
+  "price" : 1500,
+  "level" : 1,
+  "maxStack" : 1000,
+  "rarity" : "Rare",
+  "category" : "iwuniCostumeSet",
+  "description" : "A Floran funerary dress. Looks like it's raining.",
+  "shortdescription" : "Nuytsian Dress",
+  "tooltipKind" : "iwuni_customebox",
+  "tooltipFields" : {
+    "objectImage" : "/interface/iwuni_costumebox/iwuni_nuytsianbox.png"
+  },
+  "twoHanded" : true,
+
+  "inventoryIcon" : "nuytsianicon.png",
+  "animation" : "iwunidrobe_floranbox.animation",
+  "animationCustom" : {},
+  "scripts" : ["/items/active/costumeboxes/iwunidrobe_costumebox.lua"],
+
+  "fireTime" : 2.0,
+  "fireOffset" : [1.0, 0.0],
+
+  "treasure" : {
+    "pool" : "iwunidrobe_nuytsianboxloot",
+    "level" : 1
+  }
+}
