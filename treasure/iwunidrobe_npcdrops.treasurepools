@@ -203,9 +203,9 @@
     [1, {
       "pool" : [
         {"weight" : 0.04, "item" : "iwunidrobe_novakidstuffbox"},
-        {"weight" : 0.02, "item" : "iwunidrobe_desperadobox"}
-        {"weight" : 0.02, "item" : "iwunidrobe_jailbirdbox"}
-        {"weight" : 0.02, "item" : "iwunidrobe_prospectorbox"}
+        {"weight" : 0.02, "item" : "iwunidrobe_desperadobox"},
+        {"weight" : 0.02, "item" : "iwunidrobe_jailbirdbox"},
+        {"weight" : 0.02, "item" : "iwunidrobe_prospectorbox"},
         {"weight" : 0.02, "item" : "iwunidrobe_trapperbox"}
       ],
       "poolRounds" : [
@@ -221,9 +221,9 @@
     [1, {
       "pool" : [
         {"weight" : 0.04, "item" : "iwunidrobe_hunterspoilbox"},
-        {"weight" : 0.02, "item" : "iwunidrobe_lurkerbox"}
-        {"weight" : 0.02, "item" : "iwunidrobe_overgrownbox"}
-        {"weight" : 0.02, "item" : "iwunidrobe_hemiparasitebox"}
+        {"weight" : 0.02, "item" : "iwunidrobe_lurkerbox"},
+        {"weight" : 0.02, "item" : "iwunidrobe_overgrownbox"},
+        {"weight" : 0.02, "item" : "iwunidrobe_hemiparasitebox"},
         {"weight" : 0.02, "item" : "iwunidrobe_barkplatebox"}
       ],
       "poolRounds" : [
