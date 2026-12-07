@@ -3,7 +3,7 @@
     { "item" : "iwunidrobe_bloominghead", "count" : 1 },
     { "item" : "iwunidrobe_bloomingchest", "count" : 1 },
     { "item" : "iwunidrobe_bloomingpants", "count" : 1 },
-    { "item" : "iron", "count" : 5 }
+    { "item" : "ironbar", "count" : 5 }
   ],
 
   "duration" : 1,
