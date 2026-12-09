@@ -1,0 +1,130 @@
+[
+  [
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head",
+      "value": [
+        {
+          "name": "iwunidrobe_avianhat1"
+        },
+        {
+          "name": "iwunidrobe_avianhat2"
+        },
+        {
+          "name": "iwunidrobe_avianhat3"
+        },
+        {
+          "name": "iwunidrobe_avianhat4"
+        },
+        {
+          "name": "iwunidrobe_avianhat5"
+        },
+        {
+          "name": "iwunidrobe_avianhat6"
+        },
+        {
+          "name": "iwunidrobe_avianhat7"
+        },
+        {
+          "name": "iwunidrobe_avianhat8"
+        },
+        {
+          "name": "iwunidrobe_avianhat9"
+        },
+        {
+          "name": "iwunidrobe_avianhat10"
+        },
+        {
+          "name": "iwunidrobe_avianhat11"
+        },
+        {
+          "name": "iwunidrobe_avianhat12"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1/0/chest"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest/-",
+      "value": {
+        "name": "iwunidrobe_traderchest",
+        "parameters": {
+          "colorIndex": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest/-",
+      "value": {
+        "name": "iwunidrobe_warriorchest",
+        "parameters": {
+          "colorIndex": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_traderpants",
+        "parameters": {
+          "colorIndex": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_warriorpants",
+        "parameters": {
+          "colorIndex": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    }
+  ]
+]

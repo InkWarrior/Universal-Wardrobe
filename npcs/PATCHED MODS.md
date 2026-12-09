@@ -47,6 +47,7 @@
 //GALACTIC DUNGEONS
 -z4avianbandit
 -z4florancannibal
+-z4floranshaman
 -z4novabandit
 -z4novaboss
 -z4friendlynovabandit
@@ -68,10 +69,15 @@
 -sb_bunkerguard
 -sb_bunkerpyro
 -sb_spacecheesemerchant
+-sb_stimmerchant
+-sb_doctormerchant
+-sb_clothesmerchant
 
 //EXTRA DUNGEONS
 -alienjunglesavage
--letheiascientist
+-alienjunglethornhide
+-templefollower
+-battlepriest
 -sunsetdagger
 -sunsetshield
 -sunsetshotgun
@@ -84,6 +90,16 @@
 -letheiacaptain
 -letheiagrunt
 -letheiascientist
+-volcanobasedagger
+-volcanobasehunter
+-volcanobasebrute
+-volcanobasesentinel 
+-pavillionarcher
+-pavillionguard
+-pavillionsamurai
+-skytemplegrower
+-skytemplestarshot
+-skytemplesunsword
 
 //STARBURST REWORK
 -pf_stormvillager
@@ -107,6 +123,7 @@
 //BATTERED KOALA
 -bk_bunkerpyro
 -bk_bunkerguard
+-bk_hellguard
 
 //MAPLE32
 -nuuminer
@@ -115,6 +132,8 @@
 -nuusnowvillager
 -steppevillager
 -steppevillagerquest
+-villagehag
+-verdurousscientist
 
 //SCRAP VENDOR
 -alpacatest

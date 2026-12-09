@@ -1,0 +1,178 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/items/apex/0/1/0/head"
+    },
+    {
+      "op": "add",
+      "path": "/items/apex/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat1"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/apex/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat6"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/apex/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat7"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/apex/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat10"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/apex/0/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/apex/0/1/0/legs/-",
+      "value": {
+        "name": "scientistlegs"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/apex/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_mpscientistlegs"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/human/0/1/0/head"
+    },
+    {
+      "op": "add",
+      "path": "/items/human/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat1"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/human/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat6"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/human/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat7"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/human/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat10"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/human/0/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/human/0/1/0/legs/-",
+      "value": {
+        "name": "scientistlegs"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/human/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_mpscientistlegs"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/hylotl/0/1/0/head"
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_glasses4eyes"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_glasses5eyes"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat1"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat6"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat7"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_floranhat10"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/hylotl/0/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/legs/-",
+      "value": {
+        "name": "scientistlegs"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/hylotl/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_mpscientistlegs"
+      }
+    }
+  ]
+]

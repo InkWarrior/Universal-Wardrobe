@@ -1,233 +1,273 @@
 [
-    [
-        {
-            "op": "test",
-            "path": "/items/override/0/1"
-        },
-        {
-            "op": "add",
-            "path": "/items/override/0/1/-",
-            "value": {
-                "head": [
-                    {
-                        "name": "scientisthead"
-                    },
-                    ""
-                ],
-                "chest": [
-                    {
-                        "name": "iwunidrobe_spacescientist2chest",
-                        "parameters": {
-                            "colorIndex": 3
-                        }
-                    }
-                ],
-                "legs": [
-                    {
-                        "name": "iwunidrobe_spacescientist2legs",
-                        "parameters": {
-                            "colorIndex": 3
-                        }
-                    }
-                ],
-                "primary": [
-                    "npcpistol"
-                ]
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/legs/-",
+      "value": {
+        "name": "scientistlegs"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_mpscientistlegs"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_spacescientist2chest",
+            "parameters": {
+              "colorIndex": 3
             }
-        },
-        {
-            "op": "add",
-            "path": "/items/override/0/1/-",
-            "value": {
-                "head": [
-                    {
-                        "name": "scientisthead"
-                    },
-                    ""
-                ],
-                "chest": [
-                    {
-                        "name": "iwunidrobe_spacescientist2chest",
-                        "parameters": {
-                            "colorIndex": 4
-                        }
-                    }
-                ],
-                "legs": [
-                    {
-                        "name": "iwunidrobe_spacescientist2legs",
-                        "parameters": {
-                            "colorIndex": 4
-                        }
-                    }
-                ],
-                "primary": [
-                    "npcpistol"
-                ]
+          }
+        ],
+        "head": [
+          {
+            "name": "scientisthead"
+          },
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_spacescientist2legs",
+            "parameters": {
+              "colorIndex": 3
             }
-        },
-        {
-            "op": "add",
-            "path": "/items/override/0/1/-",
-            "value": {
-                "head": [
-                    {
-                        "name": "scientisthead"
-                    },
-                    ""
-                ],
-                "chest": [
-                    {
-                        "name": "iwunidrobe_spacescientist3chest"
-                    }
-                ],
-                "legs": [
-                    {
-                        "name": "iwunidrobe_spacescientist3legs"
-                    }
-                ],
-                "primary": [
-                    "npcpistol"
-                ]
+          }
+        ],
+        "primary": [
+          "npcpistol"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_spacescientist2chest",
+            "parameters": {
+              "colorIndex": 4
             }
-        }
-    ],
-    [
-        {
-            "op": "test",
-            "path": "/items/override/1/1"
-        },
-        {
-            "op": "add",
-            "path": "/items/override/1/1/-",
-            "value": {
-                "head": [
-                    {
-                        "name": "iwunidrobe_spacehelmet1"
-                    },
-                    {
-                        "name": "iwunidrobe_spacehelmet2"
-                    },
-                    {
-                        "name": "iwunidrobe_spacehelmet2alt"
-                    },
-                    {
-                        "name": "iwunidrobe_c1banditvisor8",
-                        "parameters": {
-                            "colorIndex": [
-                                4,
-                                8
-                            ]
-                        }
-                    },
-                    ""
-                ],
-                "chest": [
-                    {
-                        "name": "iwunidrobe_spacescientist2chest",
-                        "parameters": {
-                            "colorIndex": 3
-                        }
-                    }
-                ],
-                "legs": [
-                    {
-                        "name": "iwunidrobe_spacescientist2legs",
-                        "parameters": {
-                            "colorIndex": 3
-                        }
-                    }
-                ],
-                "primary": [
-                    "npcpistol"
-                ]
+          }
+        ],
+        "head": [
+          {
+            "name": "scientisthead"
+          },
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_spacescientist2legs",
+            "parameters": {
+              "colorIndex": 4
             }
-        },
-        {
-            "op": "add",
-            "path": "/items/override/1/1/-",
-            "value": {
-                "head": [
-                    {
-                        "name": "iwunidrobe_spacehelmet1"
-                    },
-                    {
-                        "name": "iwunidrobe_spacehelmet2"
-                    },
-                    {
-                        "name": "iwunidrobe_spacehelmet2alt"
-                    },
-                    {
-                        "name": "iwunidrobe_c1banditvisor8",
-                        "parameters": {
-                            "colorIndex": [
-                                4,
-                                8
-                            ]
-                        }
-                    },
-                    ""
-                ],
-                "chest": [
-                    {
-                        "name": "iwunidrobe_spacescientist2chest",
-                        "parameters": {
-                            "colorIndex": 4
-                        }
-                    }
-                ],
-                "legs": [
-                    {
-                        "name": "iwunidrobe_spacescientist2legs",
-                        "parameters": {
-                            "colorIndex": 4
-                        }
-                    }
-                ],
-                "primary": [
-                    "npcpistol"
-                ]
+          }
+        ],
+        "primary": [
+          "npcpistol"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_spacescientist3chest"
+          }
+        ],
+        "head": [
+          {
+            "name": "scientisthead"
+          },
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_spacescientist3legs"
+          }
+        ],
+        "primary": [
+          "npcpistol"
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/1/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/1/1/0/legs/-",
+      "value": {
+        "name": "scientistlegs"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/1/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_mpscientistlegs"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/1/1"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/1/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_spacescientist2chest",
+            "parameters": {
+              "colorIndex": 3
             }
-        },
-        {
-            "op": "add",
-            "path": "/items/override/1/1/-",
-            "value": {
-                "head": [
-                    {
-                        "name": "iwunidrobe_spacehelmet1"
-                    },
-                    {
-                        "name": "iwunidrobe_spacehelmet2"
-                    },
-                    {
-                        "name": "iwunidrobe_spacehelmet2alt"
-                    },
-                    {
-                        "name": "iwunidrobe_c1banditvisor8",
-                        "parameters": {
-                            "colorIndex": [
-                                4,
-                                8
-                            ]
-                        }
-                    },
-                    ""
-                ],
-                "chest": [
-                    {
-                        "name": "iwunidrobe_spacescientist3chest"
-                    }
-                ],
-                "legs": [
-                    {
-                        "name": "iwunidrobe_spacescientist3legs"
-                    }
-                ],
-                "primary": [
-                    "npcpistol"
-                ]
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_spacehelmet1"
+          },
+          {
+            "name": "iwunidrobe_spacehelmet2"
+          },
+          {
+            "name": "iwunidrobe_spacehelmet2alt"
+          },
+          {
+            "name": "iwunidrobe_c1banditvisor8",
+            "parameters": {
+              "colorIndex": [
+                4,
+                8
+              ]
             }
-        }
-    ]
+          },
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_spacescientist2legs",
+            "parameters": {
+              "colorIndex": 3
+            }
+          }
+        ],
+        "primary": [
+          "npcpistol"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/1/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_spacescientist2chest",
+            "parameters": {
+              "colorIndex": 4
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_spacehelmet1"
+          },
+          {
+            "name": "iwunidrobe_spacehelmet2"
+          },
+          {
+            "name": "iwunidrobe_spacehelmet2alt"
+          },
+          {
+            "name": "iwunidrobe_c1banditvisor8",
+            "parameters": {
+              "colorIndex": [
+                4,
+                8
+              ]
+            }
+          },
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_spacescientist2legs",
+            "parameters": {
+              "colorIndex": 4
+            }
+          }
+        ],
+        "primary": [
+          "npcpistol"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/1/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_spacescientist3chest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_spacehelmet1"
+          },
+          {
+            "name": "iwunidrobe_spacehelmet2"
+          },
+          {
+            "name": "iwunidrobe_spacehelmet2alt"
+          },
+          {
+            "name": "iwunidrobe_c1banditvisor8",
+            "parameters": {
+              "colorIndex": [
+                4,
+                8
+              ]
+            }
+          },
+          ""
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_spacescientist3legs"
+          }
+        ],
+        "primary": [
+          "npcpistol"
+        ]
+      }
+    }
+  ]
 ]

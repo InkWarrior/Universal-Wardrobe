@@ -67,5 +67,62 @@
         }
       }
     }
+  ],
+  [
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_warmongerchest",
+            "parameters": {
+              "colorIndex": 9
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "florantier6ahead",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "florantier6mhead",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "florantier5shead",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_warmongerhead",
+            "parameters": {
+              "colorIndex": 9
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_warmongerpants",
+            "parameters": {
+              "colorIndex": 9
+            }
+          }
+        ],
+        "primary": [
+          "npcfloranassaultrifle",
+          "z4npcpetcapturepodpoison"
+        ],
+        "sheathedprimary": [
+          "npcspear"
+        ]
+      }
+    }
   ]
 ]

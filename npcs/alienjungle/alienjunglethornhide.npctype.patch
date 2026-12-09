@@ -1,0 +1,154 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/dropPools"
+    },
+    {
+      "op": "add",
+      "path": "/dropPools/-",
+      "value": "iwunidrobe_floranthreatBaseTreasure"
+    }
+  ],
+  [
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/back",
+      "value": [
+        {
+          "name": "iwunidrobe_biopackback",
+          "parameters": {
+            "directives": "?replace;ffca8a=d1e160;e0975c=9bba3d;a85636=48832f;6f2919=1b4c2a"
+          }
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "iwunidrobe_biopackback",
+            "parameters": {
+              "directives": "?replace;ffca8a=d1e160;e0975c=9bba3d;a85636=48832f;6f2919=1b4c2a"
+            }
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_barkplatechest",
+            "parameters": {
+              "statusEffects": [
+                "thorns"
+              ]
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_floranbandithead9"
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_barkplatepants"
+          }
+        ],
+        "primary": [
+          {
+            "name": "npcfeneroxspear",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "weakpoison"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "sheathedprimary": [
+          {
+            "name": "npctungstenbow",
+            "parameters": {
+              "primaryAbility": {
+                "powerProjectileType": "chargedpoisonarrow",
+                "projectileType": "chargedpoisonarrow"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "iwunidrobe_biopackback",
+            "parameters": {
+              "directives": "?replace;ffca8a=d1e160;e0975c=9bba3d;a85636=48832f;6f2919=1b4c2a"
+            }
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_hemiparasitechest",
+            "parameters": {
+              "statusEffects": [
+                "thorns"
+              ]
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_floranbandithead6",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_hemiparasitepants"
+          }
+        ],
+        "primary": [
+          {
+            "name": "npcfeneroxspear",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "weakpoison"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "sheathedprimary": [
+          {
+            "name": "npctungstenbow",
+            "parameters": {
+              "primaryAbility": {
+                "powerProjectileType": "chargedpoisonarrow",
+                "projectileType": "chargedpoisonarrow"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+]

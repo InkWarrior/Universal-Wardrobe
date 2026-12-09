@@ -1,0 +1,125 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/default"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/default/-",
+      "value": "iwuni_clothingmerchantboxes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/apex"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/apex/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/apex/-",
+      "value": "iwuni_apexclothes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/avian"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/avian/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/avian/-",
+      "value": "iwuni_avianclothes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/floran"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/floran/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/floran/-",
+      "value": "iwuni_floranclothes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/glitch"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/glitch/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/glitch/-",
+      "value": "iwuni_glitchclothes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/human"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/human/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/human/-",
+      "value": "iwuni_humanclothes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/hylotl"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/hylotl/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/hylotl/-",
+      "value": "iwuni_hylotlclothes"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/merchant/categories/novakid"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/novakid/-",
+      "value": "iwuni_clothingmerchantboxes"
+    },
+    {
+      "op": "add",
+      "path": "/scriptConfig/merchant/categories/novakid/-",
+      "value": "iwuni_novakidclothes"
+    }
+  ]
+]

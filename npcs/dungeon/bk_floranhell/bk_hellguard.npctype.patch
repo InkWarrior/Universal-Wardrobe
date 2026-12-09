@@ -1,0 +1,155 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "hunterback"
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_overgrownchest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_overgrownhead"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead1"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead2"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead3"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead4"
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_overgrownpants"
+          }
+        ],
+        "primary": [
+          "npcassaultrifle",
+          "npcsniperrifle"
+        ],
+        "sheathedprimary": [
+          "npcspear"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "hunterback"
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_lurkerchest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_lurkerhead"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead13"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead14"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead15"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead16"
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_lurkerpants"
+          }
+        ],
+        "primary": [
+          "npcassaultrifle",
+          "npcsniperrifle"
+        ],
+        "sheathedprimary": [
+          "npcspear"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "hunterback"
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_hemiparasitechest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_hemiparasitehead"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead5",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead6",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead7",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead8",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_hemiparasitepants"
+          }
+        ],
+        "primary": [
+          "npcassaultrifle",
+          "npcsniperrifle"
+        ],
+        "sheathedprimary": [
+          "npcspear"
+        ]
+      }
+    }
+  ]
+]

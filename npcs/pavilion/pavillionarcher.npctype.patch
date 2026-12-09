@@ -1,0 +1,11 @@
+[
+  {
+    "op": "test",
+    "path": "/dropPools"
+  },
+  {
+    "op": "add",
+    "path": "/dropPools/-",
+    "value": "iwunidrobe_hylotlthreatBaseTreasure"
+  }
+]

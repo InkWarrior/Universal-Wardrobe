@@ -1,67 +1,128 @@
 [
-  {
-    "op": "test",
-    "path": "/items/override/0/1/0/head"
-  },
-  {
-    "op": "add",
-    "path": "/items/override/0/1/0/head/-",
-    "value": {
-      "name": "iwunidrobe_apexrebeldhat1a",
-      "parameters": {
-        "colorIndex": [
-          1
-        ]
+  [
+    {
+      "op": "test",
+      "path": "/dropPools"
+    },
+    {
+      "op": "add",
+      "path": "/dropPools/-",
+      "value": "iwunidrobe_apexthreatBaseTreasure"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1/0/head"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_apexrebeldhat1a",
+        "parameters": {
+          "colorIndex": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_apexrebeldhat2a",
+        "parameters": {
+          "colorIndex": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_apexrebeldhat3a",
+        "parameters": {
+          "colorIndex": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_apexrebeldhat4a",
+        "parameters": {
+          "colorIndex": [
+            1,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_apexrebeldhat5a",
+        "parameters": {
+          "colorIndex": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/head/-",
+      "value": {
+        "name": "iwunidrobe_ambusherhead",
+        "parameters": {
+          "colorIndex": [
+            0
+          ]
+        }
       }
     }
-  },
-  {
-    "op": "add",
-    "path": "/items/override/0/1/0/head/-",
-    "value": {
-      "name": "iwunidrobe_apexrebeldhat2a",
-      "parameters": {
-        "colorIndex": [
-          1
-        ]
+  ],
+  [
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/chest/-",
+      "value": {
+        "name": "iwunidrobe_ambusherchest",
+        "parameters": {
+          "colorIndex": [
+            1
+          ]
+        }
       }
     }
-  },
-  {
-    "op": "add",
-    "path": "/items/override/0/1/0/head/-",
-    "value": {
-      "name": "iwunidrobe_apexrebeldhat3a",
-      "parameters": {
-        "colorIndex": [
-          1
-        ]
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/items/override/0/1/0/legs"
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/legs/-",
+      "value": {
+        "name": "iwunidrobe_ambusherpants",
+        "parameters": {
+          "colorIndex": [
+            1
+          ]
+        }
       }
     }
-  },
-  {
-    "op": "add",
-    "path": "/items/override/0/1/0/head/-",
-    "value": {
-      "name": "iwunidrobe_apexrebeldhat4a",
-      "parameters": {
-        "colorIndex": [
-          1,
-          4
-        ]
-      }
-    }
-  },
-  {
-    "op": "add",
-    "path": "/items/override/0/1/0/head/-",
-    "value": {
-      "name": "iwunidrobe_apexrebeldhat5a",
-      "parameters": {
-        "colorIndex": [
-          0
-        ]
-      }
-    }
-  }
+  ]
 ]

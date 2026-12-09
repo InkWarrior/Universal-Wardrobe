@@ -1,0 +1,52 @@
+[
+  [
+    {
+      "op": "add",
+      "path": "/dropPools/-",
+      "value": "iwunidrobe_avianthreatBaseTreasure"
+    }
+  ],
+  [
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "aviangodwingsback",
+            "parameters": {
+              "colorIndex": 6
+            }
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_renegadechest",
+            "parameters": {
+              "colorIndex": 4
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_renegadehead",
+            "parameters": {
+              "colorIndex": 6
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_renegadepants",
+            "parameters": {
+              "colorIndex": 4
+            }
+          }
+        ],
+        "primary": [
+          "npcspear"
+        ]
+      }
+    }
+  ]
+]

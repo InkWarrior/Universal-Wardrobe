@@ -2,6 +2,17 @@
   [
     {
       "op": "test",
+      "path": "/dropPools"
+    },
+    {
+      "op": "add",
+      "path": "/dropPools/-",
+      "value": "iwunidrobe_floranthreatBaseTreasure"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/items/override/0/1/0/head"
     },
     {
@@ -86,6 +97,27 @@
       "value": {
         "name": "jeffback"
       }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/back/-",
+      "value": {
+        "name": "iwunidrobe_bighamback"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/back/-",
+      "value": {
+        "name": "iwunidrobe_floranbannerback"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/0/back/-",
+      "value": {
+        "name": "iwunidrobe_jarplantback"
+      }
     }
   ],
   [
@@ -106,6 +138,15 @@
           },
           {
             "name": "jeffback"
+          },
+          {
+            "name": "iwunidrobe_bighamback"
+          },
+          {
+            "name": "iwunidrobe_floranbannerback"
+          },
+          {
+            "name": "iwunidrobe_jarplantback"
           }
         ],
         "chest": [
@@ -118,21 +159,273 @@
             "name": "iwunidrobe_lurkerhead"
           },
           {
-            "name": "iwunidrobe_floranhat5a",
-            "parameters": {
-              "colorIndex": 11
-            }
+            "name": "iwunidrobe_floranbandithead13"
           },
           {
-            "name": "iwunidrobe_floranhat4a",
-            "parameters": {
-              "colorIndex": 11
-            }
+            "name": "iwunidrobe_floranbandithead14"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead15"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead16"
           }
         ],
         "legs": [
           {
             "name": "iwunidrobe_lurkerpants"
+          }
+        ],
+        "primary": [
+          {
+            "name": "npcspear",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "stun"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "npcbroadsword",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "stun"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "predatoryback"
+          },
+          {
+            "name": "spearback"
+          },
+          {
+            "name": "jeffback"
+          },
+          {
+            "name": "iwunidrobe_bighamback"
+          },
+          {
+            "name": "iwunidrobe_floranbannerback"
+          },
+          {
+            "name": "iwunidrobe_jarplantback"
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_overgrownchest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_overgrownhead"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead1"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead2"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead3"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead4"
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_overgrownpants"
+          }
+        ],
+        "primary": [
+          {
+            "name": "npcspear",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "stun"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "npcbroadsword",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "stun"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "predatoryback"
+          },
+          {
+            "name": "spearback"
+          },
+          {
+            "name": "jeffback"
+          },
+          {
+            "name": "iwunidrobe_bighamback"
+          },
+          {
+            "name": "iwunidrobe_floranbannerback"
+          },
+          {
+            "name": "iwunidrobe_jarplantback"
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_hemiparasitechest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_hemiparasitehead"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead5",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead6",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead7",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead8",
+            "parameters": {
+              "directives": "?replace;ffca8a=ec3b45;e0975c=bb2c46;a85636=761934;6f2919=3c0717"
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_hemiparasitepants"
+          }
+        ],
+        "primary": [
+          {
+            "name": "npcspear",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "stun"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "npcbroadsword",
+            "parameters": {
+              "primaryAbility": {
+                "damageConfig": {
+                  "statusEffects": [
+                    "stun"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "back": [
+          {
+            "name": "predatoryback"
+          },
+          {
+            "name": "spearback"
+          },
+          {
+            "name": "jeffback"
+          },
+          {
+            "name": "iwunidrobe_bighamback"
+          },
+          {
+            "name": "iwunidrobe_floranbannerback"
+          },
+          {
+            "name": "iwunidrobe_jarplantback"
+          }
+        ],
+        "chest": [
+          {
+            "name": "iwunidrobe_barkplatechest"
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_barkplatehead"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead9"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead10"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead11"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead11a"
+          },
+          {
+            "name": "iwunidrobe_floranbandithead12"
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_barkplatepants"
           }
         ],
         "primary": [

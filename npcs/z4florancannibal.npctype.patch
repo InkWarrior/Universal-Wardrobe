@@ -96,11 +96,89 @@
             "parameters": {
               "colorIndex": 9
             }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead14",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead15",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead16",
+            "parameters": {
+              "colorIndex": 9
+            }
           }
         ],
         "legs": [
           {
             "name": "iwunidrobe_lurkerpants",
+            "parameters": {
+              "colorIndex": 9
+            }
+          }
+        ],
+        "primary": [
+          "npcspear"
+        ],
+        "sheathedprimary": [
+          "npcfloranassaultrifle"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/items/override/0/1/-",
+      "value": {
+        "chest": [
+          {
+            "name": "iwunidrobe_overgrownhead",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead1",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead2",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead3",
+            "parameters": {
+              "colorIndex": 9
+            }
+          },
+          {
+            "name": "iwunidrobe_floranbandithead4",
+            "parameters": {
+              "colorIndex": 9
+            }
+          }
+        ],
+        "head": [
+          {
+            "name": "iwunidrobe_overgrownchest",
+            "parameters": {
+              "colorIndex": 9
+            }
+          }
+        ],
+        "legs": [
+          {
+            "name": "iwunidrobe_overgrownpants",
             "parameters": {
               "colorIndex": 9
             }
