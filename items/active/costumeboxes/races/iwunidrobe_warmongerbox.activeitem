@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Rare",
   "category" : "iwuniCostumeSet",
-  "description" : "A Floran attire for war times between tribes.",
+  "description" : "Floran attire typically used between warring tribes.",
   "shortdescription" : "Warmonger Set",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {

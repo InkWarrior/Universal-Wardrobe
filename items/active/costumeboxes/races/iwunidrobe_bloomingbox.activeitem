@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Rare",
   "category" : "iwuniCostumeSet",
-  "description" : "An old rusty armor, now reclaimed by nature.",
+  "description" : "An old set of rusty armor now reclaimed by nature.",
   "shortdescription" : "Blooming Set",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {

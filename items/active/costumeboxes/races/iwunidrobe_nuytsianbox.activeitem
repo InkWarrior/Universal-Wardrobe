@@ -5,7 +5,7 @@
   "maxStack" : 1000,
   "rarity" : "Rare",
   "category" : "iwuniCostumeSet",
-  "description" : "A Floran funerary dress. Looks like it's raining.",
+  "description" : "A Floran funerary dress. It looks like rain.",
   "shortdescription" : "Nuytsian Dress",
   "tooltipKind" : "iwuni_customebox",
   "tooltipFields" : {
