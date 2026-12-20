@@ -4,6 +4,6 @@
     { "item" : "bone", "count" : 1 }
   ],
   "duration" : 5,
-  "output" : { "item" : "iwunidrobe_floranhat9", "count" : 1 },
+  "output" : { "item" : "iwunidrobe_floranhat19", "count" : 1 },
   "groups" : [ "craftingwheel", "clothes" ]
 }

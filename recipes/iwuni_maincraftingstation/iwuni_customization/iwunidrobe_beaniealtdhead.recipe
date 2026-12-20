@@ -1,0 +1,8 @@
+{
+  "input" : [
+    { "item" : "iwunidrobe_beaniehead", "count" : 1 }
+  ],
+  "duration" : 1,
+  "output" : { "item" : "iwunidrobe_beaniealtdhead", "count" : 1 },
+  "groups" : [ "iwuni_maincraftingstation", "iwuni_customization" ]
+}

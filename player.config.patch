@@ -9,6 +9,30 @@
         }
     },
 
+//UNIVERSAL WARDROBE - GENERAL
+
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_beaniehead"
+        }
+    },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_beaniealtahead"
+        }
+    },
+    {
+        "op": "add",
+        "path": "/defaultBlueprints/tier1/-",
+        "value": {
+            "item": "iwunidrobe_beaniealtbhead"
+        }
+    },
+
 // UNIVERSAL WARDROBE - CLOTHES/CUSTOMIZATION
 
     {

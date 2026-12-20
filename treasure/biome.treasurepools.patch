@@ -78,6 +78,14 @@
             "path": "/snowTreasure/0/1/pool/-",
             "value": {
                 "weight": 0.3,
+                "item": "iwunidrobe_raindeerhathead"
+            }
+        },
+        {
+            "op": "add",
+            "path": "/snowTreasure/0/1/pool/-",
+            "value": {
+                "weight": 0.3,
                 "item": "iwunidrobe_parkahood1"
             }
         },

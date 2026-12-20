@@ -3,6 +3,6 @@
     { "item" : "plantfibre", "count" : 5 }
   ],
   "duration" : 5,
-  "output" : { "item" : "iwunidrobe_floranhat6", "count" : 1 },
+  "output" : { "item" : "iwunidrobe_floranhat16", "count" : 1 },
   "groups" : [ "craftingwheel", "clothes" ]
 }
