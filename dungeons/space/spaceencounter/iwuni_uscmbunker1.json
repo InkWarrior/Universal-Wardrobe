@@ -849,18 +849,6 @@
                  "y":424
                 }, 
                 {
-                 "gid":2147487295,
-                 "height":16,
-                 "id":1449,
-                 "name":"",
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":24,
-                 "x":1216,
-                 "y":424
-                }, 
-                {
                  "gid":3693,
                  "height":24,
                  "id":1450,
@@ -1121,6 +1109,14 @@
                  "height":16,
                  "id":1475,
                  "name":"",
+                 "properties":
+                    {
+                     "parameters":"{\"treasurePools\":[\"basicSpaceTreasure\"]}"
+                    },
+                 "propertytypes":
+                    {
+                     "parameters":"string"
+                    },
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1919,6 +1915,14 @@
                  "height":24,
                  "id":1578,
                  "name":"",
+                 "properties":
+                    {
+                     "parameters":"{\"treasurePools\":[\"basicSpaceTreasure\"]}"
+                    },
+                 "propertytypes":
+                    {
+                     "parameters":"string"
+                    },
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -2268,6 +2272,30 @@
                  "width":32,
                  "x":1176,
                  "y":392
+                }, 
+                {
+                 "gid":2147487800,
+                 "height":24,
+                 "id":1584,
+                 "name":"",
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":24,
+                 "x":1216,
+                 "y":424
+                }, 
+                {
+                 "gid":9745,
+                 "height":32,
+                 "id":1585,
+                 "name":"",
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":40,
+                 "x":1032,
+                 "y":224
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -2340,7 +2368,7 @@
          "y":0
         }],
  "nextlayerid":13,
- "nextobjectid":1584,
+ "nextobjectid":1586,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.2.2",
